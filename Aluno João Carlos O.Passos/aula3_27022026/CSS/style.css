@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css?family=Rubik:500');
+body {
+background-color: #ff0000;
+}
+p{
+text-align: center;
+}
+#RA{
+display: block; 
+margin-bottom: 10px;
+text-align: center;
+}
+section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;    
+    text-align: center;
+}
+h1 {
+color: white;
+font-family: 'poppins';
+}
+h2 {
+text-align: center;
+}
+ul{
+text-align: center;
+list-style-type: none;
+}
+body {
+font-family: Arial;
+background-color: #f4f4f4;
+}
+
+header {
+background-color: #003366;
+color: white;
+padding: 20px;
+text-align: center;
+}
+
+h2 {
+color: #003366;
+}
+
+ul {
+background-color: white;
+padding: 15px;
+}
+
+footer {
+text-align: center;
+margin-top: 20px;
+font-size: 14px;
+}
+
+section {
+display: flex;
+justify-content: space-around;
+}
+
+.list-container {
+width: 45%;
+}
