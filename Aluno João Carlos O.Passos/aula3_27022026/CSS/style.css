@@ -2,6 +2,9 @@
 body {
 background-color: #ff0000;
 }
+a{
+    color: white;
+}
 p{
 text-align: center;
 color: white;
@@ -79,11 +82,44 @@ width: 45%;
 .imagens-abaixo {
     display: flex;
     justify-content: center;
-    gap: 480px;             /* Espaço entre as fotos */
-    margin-top: 30px;      /* Empurra as imagens para baixo das listas */
+    gap: 480px;           
+    margin-top: 30px;      
 }
 
 .imagens-abaixo img {
-    width: 200px;          /* Ajuste o tamanho conforme precisar */
+    width: 200px;          
     border-radius: 8px;
+}
+
+#contato {
+    text-align: center;
+    margin-top: 40px;
+    padding: 20px;
+    background-color: #251baa;
+}
+
+.links-contato {
+    display: flex;
+    justify-content: center;
+    gap: 15px; 
+    margin-top: 10px;
+}
+
+.botao-social {
+    text-decoration: none;
+    color: white;
+    background-color: #333;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s ease; 
+}
+
+
+.botao-social:hover {
+    background-color: #0077b5;
+}
+
+.links-contato a:last-child:hover {
+    background-color: #24292e; 
 }
